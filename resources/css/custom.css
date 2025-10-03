@@ -1,0 +1,340 @@
+
+@font-face {
+    font-family: 'Jost';
+    src: url('/assets_frontend/fonts/Jost/Jost-VariableFont_wght.ttf') format('truetype');
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Jost';
+}
+
+.main-section-bg {
+    background-image: url('./assets_frontend/assets/Subtract.png');
+    background-position-y: bottom;
+}
+
+.key-card-heading {
+    font-family: 'Jost' !important;
+    font-weight: 500;
+    font-size: 22px;
+    line-height: 31.79px;
+}
+
+.industries-heading-two {
+    font-family: 'Jost' !important;
+    font-weight: 500;
+    font-size: 42px;
+    line-height: 55px;
+}
+
+.feature-courses-bg {
+    background-image: url('./assets_frontend/assets/Rectangle\ 32.png');
+}
+
+.custom-paragraph {
+    font-family: 'Jost' !important;
+    font-weight: 400;
+    font-size: 22px;
+    line-height: 30px;
+    text-align: center;
+}
+
+/* testimonial */
+
+.testimonial-card {
+    min-width: 300px;
+    max-width: 300px;
+}
+
+/* join our community */
+
+.join-our-community-bg {
+    background-image: url('./assets_frontend/assets/Group\ 28.png');
+}
+
+.shadow-custom {
+    box-shadow: 0px 15px 50px 0px #070B6A26;
+}
+
+.shadow-custom-2 {
+    box-shadow: 0px 3px 30px 5px #1d1d1e42;
+}
+
+.shadow-custom-3 {
+    box-shadow: 0px 10px 40px 0px #00000033;
+}
+
+.shadow-custom-4 {
+    box-shadow: 0px 20px 55px 0px #082D751A;
+
+}
+
+.shadow-custom-5 {
+    box-shadow: 5px 5px 10px 0px #0000001A;
+
+
+}
+
+.shadow-custom-6 {
+    box-shadow: 0px 25px 54px 0px #03155340;
+
+}
+
+
+.heading-1-color {
+    color: #F46137;
+}
+
+.text-color-one {
+    color: rgb(231, 63, 21);
+}
+
+.orange-bg {
+    background-color: #F46137;
+}
+
+.batton-one {
+    background: linear-gradient(to right, #FB5850, #E22D38);
+}
+
+/* animation */
+.animate {
+    opacity: 0;
+    transform: translateY(100px);
+    transition: opacity 2.0s ease-out, transform 2.0s ease-out;
+}
+
+.animate.visible {
+    opacity: 4;
+    transform: translateY(0);
+}
+
+.animate-2 {
+    opacity: 0;
+    transition: opacity 5.0s ease-out, transform 2.5s ease-out;
+}
+
+.animate-2.visible {
+    opacity: 1;
+    transform: scale(1);
+
+}
+
+.animate-from-left {
+    opacity: 0;
+    transform: translateX(-100px);
+    transition: opacity 2.0s ease-out, transform 2.0s ease-out;
+}
+
+.animate-from-left.visible {
+    opacity: 4;
+    transform: translateX(0);
+}
+
+@keyframes blink {
+
+    0%,
+    100% {
+        opacity: 1;
+    }
+
+    50% {
+        opacity: 0;
+    }
+}
+
+.animate-blink {
+    animation: blink 1s infinite;
+}
+
+/* service page */
+.our-success-story {
+    background-image: url('assets/services/card-bg-image.png');
+}
+
+.border-gradient-color {
+    border-bottom: 3px solid;
+    /* Set the border thickness */
+    border-image-source: linear-gradient(90deg, #FB5850 0%, #FEC345 100%);
+    border-image-slice: 1;
+    /* Ensure the gradient is applied fully */
+}
+
+
+.slick-prev:before,
+.slick-next:before {
+    color: orange;
+}
+
+.slick-dots {
+    bottom: 0px !important;
+}
+
+.slick-dots li button:before {
+    font-size: 16px;
+    color: #F46137;
+    /* Sets the color for inactive dots */
+}
+
+/* Change active dot color to orange */
+.slick-dots li.slick-active button:before {
+    font-size: 16px;
+    color: #F46137;
+    /* Sets the color for the active dot */
+}
+
+#description_one h1,
+#description_two h1,
+#description_one h2,
+#description_two h2,
+#description_one h3,
+#description_two h3 {
+    font-family: 'Jost', sans-serif;
+    font-weight: 600;
+    font-size: 22px;
+    line-height: 31.79px;
+    letter-spacing: 0%;
+    color: #060815;
+}
+
+#description_one p,
+#description_two p {
+    font-family: "Jost", sans-serif;
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 28.9px;
+    letter-spacing: 0%;
+    color: #150C28;
+}
+
+
+@media (min-width: 1200px) {
+    .line-height {
+        line-height: 65px !important;
+    }
+
+    .key-service-card {
+        width: 414px;
+        height: 213px;
+        border-radius: 10px;
+        border: 1px;
+    }
+
+    .industries-card {
+        width: 235px;
+        height: 259px;
+
+    }
+
+    .courses-card {
+        width: 330px;
+        height: 341px;
+
+    }
+
+    .case-studies-card {
+        width: 338px;
+        height: 450px;
+        border: 1px;
+
+    }
+
+    .blog-card {
+        width: 395px;
+        height: 398px;
+        border-radius: 5px;
+    }
+}
+
+@media (max-width: 768px) {
+    .main-section-bg {
+        background-image: none;
+        background-color: #172056;
+    }
+
+    /* BG images */
+    .key-services-bg-image {
+        display: none;
+    }
+
+    .feature-courses-bg {
+        background-image: url('./assets_frontend/assets/feature-courses-mobile-bg.png');
+
+    }
+
+    .join-our-community-bg {
+        background-image: none;
+    }
+
+    /* service page */
+    .our-success-story {
+        background-image: none;
+    }
+
+    .visible-mobile {
+        display: block !important;
+    }
+
+    .invisible-mobile {
+        display: none !important;
+    }
+
+    .line-height {
+        line-height: 45px !important;
+    }
+
+    .key-service-card {
+        width: 100%;
+        height: 242px;
+        border-radius: 10px;
+        border: 1px;
+    }
+
+    .industries-card {
+        width: 165.94px;
+        height: 182.89px;
+
+    }
+
+    .courses-card {
+        width: 100%;
+        height: 341px;
+
+    }
+
+    .case-studies-card {
+        width: 100%;
+        height: 450px;
+
+    }
+
+    .blog-card {
+        width: 100%;
+        height: 358px;
+        border-radius: 5px;
+    }
+
+    .industries-heading-two {
+        font-family: 'Jost' !important;
+        font-weight: 600;
+        font-size: 25px;
+        line-height: 36.13px;
+    }
+
+}
+
+/* Hidden by default on larger screens */
+@media (min-width: 769px) {
+    .visible-mobile {
+        display: none !important;
+    }
+
+    .invisible-mobile {
+        display: block !important;
+    }
+
+}

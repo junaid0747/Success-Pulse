@@ -1,0 +1,45 @@
+User-agent: *
+Disallow: /
+
+Disallow: /admin
+Disallow: /dashboard
+
+# Allow blog pages
+Allow: /blogs
+Allow: /blog-detail/
+
+# Allow course pages
+Allow: /courses-category
+Allow: /all-category
+Allow: /courses-subcategory/
+Allow: /courses/
+Allow: /course-detail/
+
+# Allow case study pages
+Allow: /success-stories
+Allow: /success-stories-detail/
+
+# Disallow unnecessary pages
+Disallow: /load-more-case-studies
+# Allow interview pages
+Allow: /interviews
+Allow: /interview-detail/
+
+# Allow business news pages
+Allow: /business-news
+Allow: /business-news-detail/
+
+# Allow company pages
+Allow: /about-us
+Allow: /contact-us
+Allow: /become-contributor
+
+# Allow additional resource pages
+Allow: /resources
+Allow: /resources-detail/
+
+# Apply No Index, No Follow for all pages
+Noindex: /
+Nofollow: /
+
+Sitemap: https://successpulse.com/sitemap.xml
